@@ -1,6 +1,6 @@
 # Pengolahan Citra Digital
 
-Repository ini digunakan sebagai wadah tugas, praktikum, dan eksperimen pada mata kuliah **Pengolahan Citra Digital**.  
+Repository ini digunakan sebagai wadah tugas dan eksperimen pada mata kuliah **Pengolahan Citra Digital**.
 Seluruh notebook, kode program, dan contoh citra di sini bertujuan untuk mendukung pemahaman konsep dasar hingga penerapan pengolahan citra secara praktis.
 
 ---
@@ -20,7 +20,7 @@ Secara umum, mata kuliah Pengolahan Citra Digital bertujuan agar mahasiswa mampu
 
 ## 🧠 Topik Utama yang Dibahas
 
-Topik yang biasanya muncul dalam perkuliahan/praktikum antara lain:
+Topik yang biasanya muncul dalam perkuliahan antara lain:
 
 1. **Dasar-dasar Citra Digital**
    - Representasi citra (grayscale, RGB, binary).
